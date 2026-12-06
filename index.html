@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pour Nabila — De la part de David</title>
+<style>
+:root{--bg1:#fff1f2;--bg2:#fef3c7;--card:rgba(255,255,255,.52);--tx:#111827;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#1c1017;--bg2:#1f1a10;--card:rgba(20,14,24,.5);--tx:#fff}}
+:root[data-theme="dark"]{--bg1:#1c1017;--bg2:#1f1a10;--card:rgba(20,14,24,.5);--tx:#fff}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--tx);min-height:100vh;display:flex;justify-content:center;align-items:center;padding:16px}
+main{width:100%;max-width:640px;border-radius:24px;overflow:hidden;background:#222;box-shadow:0 20px 50px rgba(244,63,94,.22)}
+section{display:none;position:relative}
+section.on{display:block;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){section.on{animation:none}}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center top}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(15,23,42,0),rgba(15,23,42,.12))}
+.in{position:relative;padding:26px 20px;display:flex;flex-direction:column;gap:10px;min-height:560px}
+.c{padding:10px 14px;border-radius:16px;background:var(--card);border-left:4px solid var(--a);line-height:1.5;font-size:15px;font-weight:500;backdrop-filter:blur(1.5px);text-shadow:0 0 8px var(--card),0 0 3px var(--card)}
+.c b{color:var(--a)}
+.song{text-align:center;font-style:italic;line-height:2;border-left:0}
+.sig{align-self:flex-end;background:var(--card);padding:6px 16px;border-radius:99px;font-style:italic;font-weight:600}
+.nav{margin-top:auto;display:flex;justify-content:space-between;gap:10px;padding-top:14px;border-top:1px solid rgba(255,255,255,.4)}
+button,label.b{font:inherit;font-weight:600;border:0;border-radius:12px;padding:12px 22px;cursor:pointer;color:#fff;background:linear-gradient(90deg,#e11d48,#db2777)}
+button.g{background:rgba(255,255,255,.92);color:#1f2937}
+button:focus-visible,label.b:focus-within{outline:3px solid #fbbf24;outline-offset:2px}
+.mus{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px;border-radius:16px;background:rgba(17,12,28,.88);color:#fde68a;font-size:14px}
+.mus button,.mus label.b{padding:9px 16px;font-size:14px;border-radius:99px}
+.mus label.b{background:rgba(255,255,255,.16)}
+#cm{width:100%}
+#glob{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:9;padding:8px 12px;border-radius:99px;background:rgba(17,24,39,.88)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<button id="glob" onclick="gl()" title="Couper ou réactiver la musique" hidden>🔊</button>
+<main>
+
+<section id="p1" class="on">
+  <div class="bg" style="background-image:url(photos/photo1.jpg)"></div>
+  <div class="in">
+    <div class="c" style="--a:#e11d48"><b>Bonjour Nabila ✨</b> — J'espère que tu vas bien aujourd'hui. Toi et ton <b>teint clair</b>, vous avez toujours apporté de la lumière et de la bonne humeur autour de vous.</div>
+    <div class="c" style="--a:#b45309">C'est <b>David</b>. Je voulais te laisser ce petit mot amical pour te souhaiter de bons moments, de belles réussites et <b>les meilleurs jours de ta vie</b>.</div>
+    <div class="sig">— David 🌸</div>
+    <div class="nav" style="justify-content:flex-end"><button onclick="go(2,true)">Suivant</button></div>
+  </div>
+</section>
+
+<section id="p2">
+  <div class="bg" style="background-image:url(photos/photo2.jpg)"></div>
+  <div class="in">
+    <div class="c" style="--a:#0369a1">Je repense souvent à nos moments sur le <b>même banc</b>. Même <b>lors des compositions</b>, on trouvait toujours le moyen de se taquiner un peu sur le même banc, dans une complicité naturelle qui me fait toujours sourire.</div>
+    <div class="c" style="--a:#7e22ce">Tu me donnais aussi des <b>conseils sur les filles et sur comment les aborder</b> avec une assurance bien à toi. Même si nous ne sommes plus ensemble, tu n'as pas encore pris la retraite de ton poste de conseillère et il n'y a pas encore de candidat pour te remplacer : ne rate pas ton poste et ne pas abandonner son poste, je veux toujours te voir à ton poste ! 😂😂😂</div>
+    <div class="c" style="--a:#e11d48">C'est à partir de cette année que je me suis autant attaché à toi et que je t'ai donné tout mon cœur. Même si maintenant nous ne sommes plus ensemble, je te souhaite de bons moments dans ta vie : même si notre voie ne se croise pas, même si nous ne sommes plus ensemble, même si nous avions été ensemble, même si nous n'avions pas été ensemble, et même si nous ne serons plus ensemble.</div>
+    <div class="c" style="--a:#047857">Je garde de très bons souvenirs de nos échanges et je te souhaite de tout cœur de bons moments, de la joie et <b>les meilleurs jours de ta vie</b>.</div>
+    <div class="nav"><button class="g" onclick="go(1)">Précédent</button><button onclick="go(3)">Suivant</button></div>
+  </div>
+</section>
+
+<section id="p3">
+  <div class="bg" style="background-image:url(photos/photo3.jpg)"></div>
+  <div class="in">
+    <div class="c" style="--a:#047857">Même <b>lors des compositions</b> sur le même banc, nos petites taquineries et nos échanges continuaient tranquillement, entre fous rires discrets et piques amicales !</div>
+    <div class="c" style="--a:#b45309">Tu me donnais des <b>conseils sur les filles et sur comment les aborder</b> avec un aplomb impressionnant, pendant que je te taquinais même lors des compositions avec ton air de <b>fille claire</b>. Pas question de prendre retraite tant qu'il n'y a aucun candidat pour ton poste : ne rate pas ce poste et ne pas abandonner son poste, je veux toujours te voir à ton poste ! 😂😂😂</div>
+    <div class="c" style="--a:#be185d">Nos taquineries sur le même banc, même lors des compositions, avaient vraiment leur style. Je te souhaite de garder ce bel élan, de rire de bon cœur et de vivre des journées pleines de bons souvenirs ! 😉</div>
+    <div class="nav"><button class="g" onclick="go(2)">Précédent</button><button onclick="go(4)">Suivant</button></div>
+  </div>
+</section>
+
+<section id="p4">
+  <div class="bg" style="background-image:url(photos/photo4.jpg)"></div>
+  <div class="in">
+    <div class="mus">
+      <button id="mel" onclick="tg()">🎹 Écouter la mélodie piano</button>
+      <label class="b">🎵 Choisir ma chanson MP3<input type="file" accept="audio/*" onchange="mp(event)" hidden></label>
+      <div id="st" style="width:100%"></div>
+      <div id="cm" hidden><div id="nm" style="font-size:12px;margin-bottom:4px"></div><audio id="mp3" controls style="width:100%;height:36px"></audio></div>
+    </div>
+    <div class="c song" style="--a:#e11d48">« Ton <b>teint clair</b> brillait comme un rayon du matin,<br>Sur le <b>même banc</b> où se croisaient nos chemins,<br>Même <b>lors des compositions</b>, nos taquineries revenaient,<br>Tes <b>conseils sur les filles</b> et comment les aborder m'accompagnaient.<br>Pas de retraite sans candidat prêt, ne rate pas ton poste et ne pas abandonner son poste,<br>Je veux toujours te voir à ce poste, même si on n'est plus ensemble, crois-moi. » 😂😂😂</div>
+    <div class="c song" style="--a:#4f46e5">« C'est à partir de cette année que je t'ai donné tout mon cœur,<br>Et même si aujourd'hui nous ne sommes plus ensemble,<br>Que notre voie ne se croise pas, qu'on soit ou non ensemble,<br>Qu'on ait été ensemble ou non, ou qu'on ne le soit plus,<br>Je te souhaite de bons moments et <b>les meilleurs jours</b>, c'est certain. »</div>
+    <div class="sig">David ✨</div>
+    <div class="nav"><button class="g" onclick="go(3)">Précédent</button><button onclick="go(1)">Suivant</button></div>
+  </div>
+</section>
+</main>
+
+<script>
+let ctx=null,on=false,tm=null,auto=false;
+const $=i=>document.getElementById(i);
+const seq=[[329.63,130.81,.5],[392,0,.45],[493.88,0,.55],[523.25,174.61,.75],[493.88,0,.45],[440,146.83,.65],[392,0,.5],[329.63,196,.55],[392,0,.5],[440,174.61,.6],[392,0,.5],[329.63,196,.5],[293.66,0,.55],[261.63,130.81,1.2]];
+function go(n,a){
+  if(a&&!auto){auto=true;song();}
+  document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));
+  $('p'+n).classList.add('on');scrollTo({top:0,behavior:'smooth'});
+}
+function song(){
+  const p=$('mp3');p.src='chanson.mp3';
+  p.onplay=()=>{ui(true,'Lecture de votre chanson...');$('nm').textContent='🎶 chanson.mp3';$('cm').hidden=false;};
+  p.onpause=p.onended=()=>ui(false);
+  p.play().catch(()=>{p.removeAttribute('src');if(!on)piano();});
+}
+function ui(p,t){$('glob').hidden=false;$('glob').textContent=p?'🔊':'🔇';$('mel').textContent=p?'⏹️ Arrêter la mélodie':'🎹 Écouter la mélodie piano';$('st').textContent=t||'';}
+function note(f,t,d,v,ty){const o=ctx.createOscillator(),g=ctx.createGain();o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.05);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+d+.02);}
+function stop(){on=false;clearTimeout(tm);if(ctx){ctx.close().catch(()=>{});ctx=null;}ui(false);}
+function piano(){
+  try{
+    stop();const A=window.AudioContext||window.webkitAudioContext;if(!A)return;
+    ctx=new A();on=true;ui(true,'Sérénade au piano en cours...');
+    let t=ctx.currentTime+.05;
+    seq.forEach(([f,b,d])=>{note(f,t,d,.14,'triangle');note(f/2,t,d,.05,'sine');if(b)note(b,t,d*1.8,.1,'sine');t+=d*.92;});
+    tm=setTimeout(()=>{if(on)piano();},(t-ctx.currentTime)*1000+350);
+  }catch(e){stop();}
+}
+function tg(){const p=$('mp3');if(!p.paused)p.pause();on?stop():piano();}
+function gl(){const p=$('mp3');if(p.src){p.paused?p.play().catch(()=>{}):p.pause();}else tg();}
+function mp(e){
+  const f=e.target.files&&e.target.files[0];if(!f)return;
+  stop();const p=$('mp3');p.src=URL.createObjectURL(f);
+  $('nm').textContent='🎶 '+f.name;$('cm').hidden=false;
+  p.onplay=()=>ui(true,'Lecture de votre chanson...');
+  p.onpause=p.onended=()=>ui(false);
+  p.play().catch(()=>{});
+}
+</script>
+</body>
+</html>
